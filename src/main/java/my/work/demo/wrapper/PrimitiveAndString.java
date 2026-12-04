@@ -2,7 +2,7 @@ package my.work.demo.wrapper;
 
 public class PrimitiveAndString {
 
-    public static void main(String[] args) {
+    static void main() {
         PrimitiveAndString.conversionWithWrapper();
         PrimitiveAndString.conversionWithString();
     }

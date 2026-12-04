@@ -1,18 +1,19 @@
 package my.work.demo.data.type;
 
 public class ExplicitCast {
-	public static void main(String[] args) {
-		int i = 100;
-		byte b = (byte) i;
-		System.out.println(b);
 
-		int a = 97;
-		char ch = (char) a;
-		System.out.println(ch);
+    static void main() {
+        int i = 100;
+        byte b = (byte) i;
+        System.out.println(b);
 
-		int d = 130;
-		byte e = (byte) d;
-		System.out.println(e);
-	}
+        int a = 97;
+        char ch = (char) a;
+        System.out.println(ch);
+
+        int d = 130;
+        byte e = (byte) d;
+        System.out.println(e);
+    }
 
 }

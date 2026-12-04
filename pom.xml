@@ -5,4 +5,7 @@
     <groupId>my.work</groupId>
     <artifactId>core-java</artifactId>
     <version>0.0.1-SNAPSHOT</version>
+    <properties>
+        <maven.compiler.release>27</maven.compiler.release>
+    </properties>
 </project>

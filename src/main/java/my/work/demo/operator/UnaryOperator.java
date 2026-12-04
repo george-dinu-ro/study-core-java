@@ -1,7 +1,8 @@
 package my.work.demo.operator;
 
 public class UnaryOperator {
-    public static void main(String[] args) {
+
+    static void main() {
         int i = 10;
 
         UnaryOperator.preIncrement(i);

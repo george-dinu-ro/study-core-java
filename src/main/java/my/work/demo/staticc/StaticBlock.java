@@ -10,7 +10,7 @@ public class StaticBlock {
         System.out.println("Inside second static block");
     }
 
-    public static void main(String[] args) {
+    static void main() {
         System.out.println("Inside main method");
     }
 

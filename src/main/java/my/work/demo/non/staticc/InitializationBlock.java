@@ -2,19 +2,19 @@ package my.work.demo.non.staticc;
 
 public class InitializationBlock {
 
-	static {
-		System.out.println("Inside static block");
-	}
+    static {
+        System.out.println("Inside static block");
+    }
 
-	{
-		System.out.println("Inside non static block");
-	}
+    {
+        System.out.println("Inside non static block");
+    }
 
-	public InitializationBlock() {
-		System.out.println("Inside constructor");
-	}
+    public InitializationBlock() {
+        System.out.println("Inside constructor");
+    }
 
-	public static void main(String[] args) {
+	static void main() {
 		System.out.println("Inside main method");
 		new InitializationBlock();
 		new InitializationBlock();

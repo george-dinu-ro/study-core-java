@@ -2,19 +2,19 @@ package my.work.demo.non.staticc;
 
 public class NonStaticBlock {
 
-	{
-		System.out.println("Inside first non static block");
-	}
+    {
+        System.out.println("Inside first non static block");
+    }
 
-	{
-		System.out.println("Inside second non static block");
-	}
+    {
+        System.out.println("Inside second non static block");
+    }
 
-	public NonStaticBlock() {
-		System.out.println("Inside constructor");
-	}
+    public NonStaticBlock() {
+        System.out.println("Inside constructor");
+    }
 
-	public static void main(String[] args) {
+	static void main() {
 		System.out.println("Inside main method");
 		new NonStaticBlock();
 	}

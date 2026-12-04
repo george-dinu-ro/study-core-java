@@ -2,7 +2,7 @@ package my.work.demo.wrapper;
 
 public class ObjectAndString {
 
-    public static void main(String[] args) {
+    static void main() {
         ObjectAndString.conversionWithWrapperV1();
         ObjectAndString.conversionWithWrapperV2();
         ObjectAndString.conversionWithString();

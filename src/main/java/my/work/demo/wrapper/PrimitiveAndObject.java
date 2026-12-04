@@ -2,7 +2,7 @@ package my.work.demo.wrapper;
 
 public class PrimitiveAndObject {
 
-    public static void main(String[] args) {
+    static void main() {
         PrimitiveAndObject.explicitConversion();
         PrimitiveAndObject.implicitConversion();
     }

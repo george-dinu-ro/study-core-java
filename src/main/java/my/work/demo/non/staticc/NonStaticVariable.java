@@ -20,7 +20,7 @@ public class NonStaticVariable {
         System.out.println("Print variable: " + this.variable);
     }
 
-    public static void main(String[] args) {
+    static void main() {
         System.out.println("Inside main method");
         NonStaticVariable obj = new NonStaticVariable("non statis variable");
         System.out.println("Inside main method");
