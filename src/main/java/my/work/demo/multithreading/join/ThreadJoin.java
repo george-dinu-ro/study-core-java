@@ -1,4 +1,4 @@
-package my.work.demo.multithreaded.join;
+package my.work.demo.multithreading.join;
 
 public class ThreadJoin extends Thread {
 

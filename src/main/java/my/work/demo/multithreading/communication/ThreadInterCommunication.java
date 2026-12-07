@@ -1,4 +1,4 @@
-package my.work.demo.multithreaded.communication;
+package my.work.demo.multithreading.communication;
 
 public class ThreadInterCommunication extends Thread {
 

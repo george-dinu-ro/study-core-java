@@ -1,4 +1,4 @@
-package my.work.demo.multithreaded.daemon;
+package my.work.demo.multithreading.daemon;
 
 public class DaemonThread extends Thread {
 

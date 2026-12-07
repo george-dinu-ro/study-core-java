@@ -1,4 +1,4 @@
-package my.work.demo.multithreaded.deadlock;
+package my.work.demo.multithreading.deadlock;
 
 public class DeadlockThread implements Runnable {
 

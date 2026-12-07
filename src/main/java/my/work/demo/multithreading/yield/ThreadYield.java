@@ -1,4 +1,4 @@
-package my.work.demo.multithreaded.yield;
+package my.work.demo.multithreading.yield;
 
 public class ThreadYield extends Thread {
 

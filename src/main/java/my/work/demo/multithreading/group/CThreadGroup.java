@@ -1,4 +1,4 @@
-package my.work.demo.multithreaded.group;
+package my.work.demo.multithreading.group;
 
 public class CThreadGroup {
 

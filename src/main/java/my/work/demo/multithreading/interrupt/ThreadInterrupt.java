@@ -1,4 +1,4 @@
-package my.work.demo.multithreaded.interrupt;
+package my.work.demo.multithreading.interrupt;
 
 public class ThreadInterrupt extends Thread {
 
