@@ -1,4 +1,4 @@
-package my.work.demo.stream.copier.binary;
+package my.work.demo.io.copier.binary;
 
 import java.io.*;
 

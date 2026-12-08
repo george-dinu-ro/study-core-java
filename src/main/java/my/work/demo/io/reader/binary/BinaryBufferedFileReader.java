@@ -1,4 +1,4 @@
-package my.work.demo.stream.reader.binary;
+package my.work.demo.io.reader.binary;
 
 import java.io.BufferedInputStream;
 import java.io.FileInputStream;

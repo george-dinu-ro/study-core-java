@@ -1,4 +1,4 @@
-package my.work.demo.stream.tokenizer;
+package my.work.demo.io.tokenizer;
 
 import java.util.StringTokenizer;
 

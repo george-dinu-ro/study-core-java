@@ -1,17 +1,17 @@
-package my.work.demo.stream.reader.text;
+package my.work.demo.io.reader.binary;
 
-import java.io.FileReader;
+import java.io.FileInputStream;
 import java.io.IOException;
 
-public class TextFileReader {
+public class BinaryFileReader {
 
     private static final String PATH = "src/main/resources/";
 
     public static void read(String fileName) {
-        try (var reader = new FileReader(PATH + fileName)) {
+        try (var inputStream = new FileInputStream(BinaryFileReader.PATH + fileName)) {
             int i;
 
-            while ((i = reader.read()) != -1) {
+            while ((i = inputStream.read()) != -1) {
                 System.out.print((char) i);
             }
 
@@ -21,6 +21,7 @@ public class TextFileReader {
     }
 
     static void main() {
-        TextFileReader.read("flat-text-file.txt");
+        BinaryFileReader.read("flat-text-file.txt");
     }
+
 }

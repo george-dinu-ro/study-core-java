@@ -1,4 +1,4 @@
-package my.work.demo.stream.searilizer;
+package my.work.demo.io.searilizer;
 
 import java.io.File;
 import java.io.FileInputStream;

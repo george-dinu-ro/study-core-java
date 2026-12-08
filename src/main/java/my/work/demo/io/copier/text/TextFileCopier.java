@@ -1,4 +1,4 @@
-package my.work.demo.stream.copier.text;
+package my.work.demo.io.copier.text;
 
 import java.io.FileReader;
 import java.io.FileWriter;

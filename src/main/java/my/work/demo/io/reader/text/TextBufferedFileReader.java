@@ -1,4 +1,4 @@
-package my.work.demo.stream.reader.text;
+package my.work.demo.io.reader.text;
 
 import java.io.BufferedReader;
 import java.io.FileReader;

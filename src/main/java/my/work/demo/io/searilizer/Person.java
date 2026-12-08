@@ -1,4 +1,4 @@
-package my.work.demo.stream.searilizer;
+package my.work.demo.io.searilizer;
 
 import java.io.Serializable;
 
