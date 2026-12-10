@@ -14,6 +14,8 @@ public class ThreadInterCommunication extends Thread {
 
         synchronized (ThreadInterCommunication.LOCK) {
             while (!ThreadInterCommunication.isJobDone) {
+                System.out.println("Waiting ...");
+
                 ThreadInterCommunication.LOCK.wait();
                 System.out.println("Sum is: " + ThreadInterCommunication.sum);
             }
